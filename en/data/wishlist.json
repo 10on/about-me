@@ -61,14 +61,6 @@
     ]
   },
   {
-    "title": "Floor-to-ceiling cat tree",
-    "tags": ["apartment"],
-    "img": "../img/wishlist/cat-tree-ceiling.webp",
-    "links": [
-      { "url": "https://www.amazon.de/gp/product/B09Q3CNHSQ", "label": "amazon.de" }
-    ]
-  },
-  {
     "title": "X-COM UFO Defense PC 3.5 Floppy Big Box",
     "tags": ["retro"],
     "status": "bought",
