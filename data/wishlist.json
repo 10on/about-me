@@ -78,5 +78,26 @@
       { "url": "https://a.aliexpress.com/_EvdrqX0", "label": "aliexpress" },
       { "url": "https://ozon.ru/t/QW0AvQe", "label": "ozon.ru" }
     ]
+  },
+  {
+    "title": "Ulanzi LM01",
+    "desc": "Проекционный фонарь для съёмки. Хочу проецировать узоры на стену в кадре.",
+    "tags": [
+      "видео"
+    ],
+    "img": "https://www.ulanzi.com/cdn/shop/files/L219.jpg?v=1760078236&width=416",
+    "links": [
+      {
+        "url": "https://www.ulanzi.com/products/lm01-photography-flashlight-l219",
+        "label": "ulanzi.com"
+      }
+    ]
+  },
+  {
+    "title": "Веб-камера",
+    "desc": "С хорошей картинкой, встроенным микрофоном и креплением на монитор.",
+    "tags": [
+      "видео"
+    ]
   }
 ]
