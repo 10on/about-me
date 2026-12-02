@@ -168,12 +168,9 @@
             container.innerHTML = '<div class="items-list">' + rows + '</div>';
         }
 
-        Promise.all([
-            fetch('data/wishlist.json').then(function (r) { return r.ok ? r.json() : []; }),
-            fetch('data/tags.json').then(function (r) { return r.ok ? r.json() : []; })
-        ]).then(function (results) {
-            wishlistData = results[0];
-            allTags = results[1];
+        fetch('data/wishlist.json').then(function (r) { return r.ok ? r.json() : []; }).then(function (items) {
+            wishlistData = items;
+            allTags = Array.from(new Set(items.flatMap(function (item) { return item.tags || []; }))).sort();
             renderChips();
             renderWishlist();
         }).catch(function () {
