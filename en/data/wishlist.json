@@ -78,5 +78,26 @@
       { "url": "https://a.aliexpress.com/_EvdrqX0", "label": "aliexpress" },
       { "url": "https://ozon.ru/t/QW0AvQe", "label": "ozon.ru" }
     ]
+  },
+  {
+    "title": "Ulanzi LM01",
+    "desc": "Projection flashlight for casting patterns on a wall during filming.",
+    "tags": [
+      "video"
+    ],
+    "img": "https://www.ulanzi.com/cdn/shop/files/L219.jpg?v=1760078236&width=416",
+    "links": [
+      {
+        "url": "https://www.ulanzi.com/products/lm01-photography-flashlight-l219",
+        "label": "ulanzi.com"
+      }
+    ]
+  },
+  {
+    "title": "Webcam",
+    "desc": "Good picture quality, a built-in microphone and a monitor mount.",
+    "tags": [
+      "video"
+    ]
   }
 ]
