@@ -107,6 +107,9 @@
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/HP_LaserJet_P1102w.jpg/960px-HP_LaserJet_P1102w.jpg",
     "tags": [
       "самоделки"
+    ],
+    "links": [
+      { "url": "https://www.amazon.de/Brother-HL-L2400DWE-Black-White-automatic-printing", "label": "Brother HL-L2400DWE — пример на Amazon.de" }
     ]
   },
   {
