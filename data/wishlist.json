@@ -120,5 +120,33 @@
     "tags": [
       "видео"
     ]
+  },
+  {
+    "title": "Тестер USB-C кабелей",
+    "desc": "Для проверки линий данных, зарядки и чтения E-Marker. Например, Treedix STRX5-0816-AC.",
+    "tags": [
+      "самоделки"
+    ],
+    "img": "https://treedixofficial.com/cdn/shop/files/treedix_USB_Cable_Tester_9977c198-40c2-4182-a15c-1d97ea257b4f.jpg?v=1784874985&width=600",
+    "links": [
+      {
+        "url": "https://treedixofficial.com/products/treedix-usb-cable-tester-usb-c-cable-tester-usb-tester-for-data-transmission-and-power-transmission-cable-testing-resistor-testing-type-c-emarker-for-usb-a-micro-b-micro-b-3-0-type-c-lighting-mini-b",
+        "label": "Treedix — пример"
+      }
+    ]
+  },
+  {
+    "title": "Тепловизор для смартфона",
+    "desc": "С USB-C и поддержкой iPhone. Для диагностики электроники и поиска источников нагрева.",
+    "tags": [
+      "самоделки"
+    ],
+    "img": "https://thermalmaster.com/cdn/shop/files/p1-mainpic-update2.jpg?v=1766224421&width=600",
+    "links": [
+      {
+        "url": "https://thermalmaster.com/products/thermal-master-p1",
+        "label": "Thermal Master P1 — пример"
+      }
+    ]
   }
 ]
