@@ -148,5 +148,32 @@
         "label": "Thermal Master P1 — пример"
       }
     ]
+  },
+  {
+    "title": "Зарядная станция UGREEN Nexode",
+    "desc": "Настольная GaN-зарядка на 100 Вт или больше, с несколькими USB-C и USB-A.",
+    "tags": [
+      "квартира"
+    ],
+    "img": "https://www.ugreen.com/cdn/shop/files/5ef937cff21e34d9f73de58820c77ad2.webp?v=1766052533&width=600",
+    "links": [
+      {
+        "url": "https://www.ugreen.com/en-ae/products/ae-90929",
+        "label": "UGREEN 100W — пример"
+      }
+    ]
+  },
+  {
+    "title": "Динамическая подсветка телевизора",
+    "desc": "RGBIC-лента с камерой для синхронизации цветов с изображением на экране.",
+    "tags": [
+      "квартира"
+    ],
+    "links": [
+      {
+        "url": "https://www.aliexpress.com/item/1005008477805365.html",
+        "label": "AliExpress — пример"
+      }
+    ]
   }
 ]
