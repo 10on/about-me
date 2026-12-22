@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" role="img" font-family="'Space Mono','SF Mono',Consolas,Menlo,monospace" font-size="18" fill="#1A1C20">
+<title>Детали большого ящика</title>
+<rect width="640" height="440" rx="12" fill="#E6CDA3"/>
+<polygon points="442.0,259.7 238.3,377.3 238.3,374.8 442.0,257.2" fill="#C6A36D" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="126.3,312.6 238.3,377.3 238.3,374.8 126.3,310.1" fill="#DDC08C" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="330.0,192.5 442.0,257.2 238.3,374.8 126.3,310.1" fill="#F1DDB6" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="476.0,204.3 474.6,205.2 474.6,127.5 476.0,126.6" fill="#D9BF92" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="365.5,142.2 474.6,205.2 474.6,127.5 365.5,64.5" fill="#EAD5AF" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="366.9,63.6 476.0,126.6 474.6,127.5 365.5,64.5" fill="#F7EAD0" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="407.3,101.2 405.2,100.5 403.4,100.9 402.2,102.2 401.8,104.4 402.2,107.0 403.4,109.8 405.2,112.1 407.3,113.8 432.8,128.5 434.8,129.3 436.6,128.9 437.8,127.6 438.2,125.4 437.8,122.7 436.6,120.0 434.8,117.6 432.8,115.9" fill="#5A4A37" fill-opacity="0.8" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="296.0,141.3 92.3,258.9 92.3,181.2 296.0,63.6" fill="#D9BF92" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="90.9,258.1 92.3,258.9 92.3,181.2 90.9,180.4" fill="#EAD5AF" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="294.5,62.8 296.0,63.6 92.3,181.2 90.9,180.4" fill="#F7EAD0" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="343.6,142.2 332.7,142.2 332.7,64.5 343.6,64.5" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="338.2,139.0 343.6,142.2 343.6,64.5 338.2,61.3" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="332.7,142.2 338.2,139.0 338.2,61.3 332.7,64.5" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="338.2,61.3 343.6,64.5 332.7,64.5" fill="#EE7440" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="441.8,198.9 441.8,205.2 441.8,127.5 441.8,121.2" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="447.3,202.0 441.8,198.9 441.8,121.2 447.3,124.3" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="441.8,205.2 447.3,202.0 447.3,124.3 441.8,127.5" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="447.3,124.3 441.8,121.2 441.8,127.5" fill="#EE7440" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="126.5,267.6 126.5,261.3 126.5,183.6 126.5,189.9" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="121.0,264.4 126.5,267.6 126.5,189.9 121.0,186.7" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="126.5,261.3 121.0,264.4 121.0,186.7 126.5,183.6" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="121.0,186.7 126.5,189.9 126.5,183.6" fill="#EE7440" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="224.7,324.3 235.6,324.3 235.6,246.6 224.7,246.6" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="230.2,327.4 224.7,324.3 224.7,246.6 230.2,249.7" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="235.6,324.3 230.2,327.4 230.2,249.7 235.6,246.6" fill="#D9622F" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="230.2,249.7 224.7,246.6 235.6,246.6" fill="#EE7440" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="477.5,246.1 273.8,363.7 273.8,286.0 477.5,168.4" fill="#D9BF92" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="272.4,362.9 273.8,363.7 273.8,286.0 272.4,285.2" fill="#EAD5AF" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="476.0,167.6 477.5,168.4 273.8,286.0 272.4,285.2" fill="#F7EAD0" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="202.9,362.1 201.4,362.9 201.4,285.2 202.9,284.4" fill="#D9BF92" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="92.3,299.9 201.4,362.9 201.4,285.2 92.3,222.2" fill="#EAD5AF" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="93.8,221.4 202.9,284.4 201.4,285.2 92.3,222.2" fill="#F7EAD0" fill-opacity="1" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<polygon points="134.1,258.9 132.0,258.2 130.3,258.6 129.1,259.9 128.7,262.1 129.1,264.7 130.3,267.5 132.0,269.9 134.1,271.5 159.6,286.2 161.7,287.0 163.5,286.6 164.6,285.3 165.1,283.1 164.6,280.4 163.5,277.7 161.7,275.3 159.6,273.6" fill="#5A4A37" fill-opacity="0.8" stroke="#4A3D2E" stroke-width=".9" stroke-linejoin="round"/>
+<text x="188.0" y="122.0" text-anchor="end" font-size="16">боковая 560 × 185</text>
+<text x="436.0" y="84.0" text-anchor="start" font-size="16">торец 300 × 185</text>
+<text x="338.0" y="46.0" text-anchor="middle" font-size="16" fill="#B14A1E">рейки 15 × 15</text>
+<text x="125.0" y="388.0" text-anchor="middle" font-size="16">торец 300 × 185</text>
+<text x="400.0" y="372.0" text-anchor="start" font-size="16">боковая 560 × 185</text>
+<text x="250.0" y="418.0" text-anchor="middle" font-size="16">дно 560 × 308</text>
+</svg>

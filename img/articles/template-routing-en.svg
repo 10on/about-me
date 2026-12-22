@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" font-family="'Space Mono','SF Mono',Consolas,Menlo,monospace" font-size="22" fill="#1A1C20">
+<title>The collar rides against the template wall, the bit spins inside it</title>
+<style>.still{display:none}@media (prefers-reduced-motion:reduce){.anim{display:none}.still{display:inline}}</style>
+<rect width="640" height="340" rx="12" fill="#E6CDA3"/>
+<g transform="translate(0 -20)">
+<path fill-rule="evenodd" d="M85 65H555V315H85ZM215 125H425A65 65 0 0 1 425 255H215A65 65 0 0 1 215 125Z" fill="#EE7440"/>
+<path class="anim" d="M215 155H425A35 35 0 0 1 425 225H215A35 35 0 0 1 215 155Z" fill="none" stroke="#7A5A38" stroke-width="26" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="100"><animate attributeName="stroke-dashoffset" values="100;0;0" keyTimes="0;.85;1" dur="9s" repeatCount="indefinite"/></path>
+<path class="still" d="M215 155H425A35 35 0 0 1 425 225H215A35 35 0 0 1 215 155Z" fill="none" stroke="#7A5A38" stroke-width="26"/>
+<path d="M215 125H425A65 65 0 0 1 425 255H215A65 65 0 0 1 215 125Z" fill="none" stroke="#B14A1E" stroke-width="2"/>
+<text x="100" y="302">template</text><text x="100" y="346">plywood</text>
+<g transform="translate(264 339) scale(.45)"><circle r="25" fill="none" stroke="#1A1C20" stroke-width="13"/><circle r="25" fill="none" stroke="#fff" stroke-width="9"/></g><text x="286" y="346">collar</text>
+<circle cx="440" cy="339" r="9"/><text x="458" y="346">bit</text>
+<g class="anim"><circle r="25" fill="none" stroke="#1A1C20" stroke-width="13"/><circle r="25" fill="none" stroke="#fff" stroke-width="9"/><circle r="13" fill="#1A1C20"/><path d="M-8 0H8M0 -8V8" stroke="#C9CDD4" stroke-width="3"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur=".6s" repeatCount="indefinite"/></path><animateMotion path="M215 155H425A35 35 0 0 1 425 225H215A35 35 0 0 1 215 155Z" keyPoints="0;1;1" keyTimes="0;.85;1" calcMode="linear" dur="9s" repeatCount="indefinite"/></g>
+<g class="still" transform="translate(320 155)"><circle r="25" fill="none" stroke="#1A1C20" stroke-width="13"/><circle r="25" fill="none" stroke="#fff" stroke-width="9"/><circle r="13" fill="#1A1C20"/></g>
+</g>
+</svg>

@@ -51,7 +51,7 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Space+Mono:wght@400;700&display=swap">
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"></noscript>
-    <link rel="stylesheet" href="../../style.css?v=6510d3d9">
+    <link rel="stylesheet" href="../../style.css?v=2e3fde09">
 </head>
 <body>
     <header>
@@ -364,7 +364,11 @@ In txtsetup.oem:  PCI\VEN_1002&amp;DEV_4391&amp;CC_0106
 
         var modal = document.getElementById('img-modal');
         var modalImg = document.getElementById('img-modal-img');
-        function closeModal() { modal.classList.remove('open'); }
+        var modalVideo = null;
+        function closeModal() {
+            modal.classList.remove('open');
+            if (modalVideo) { modalVideo.remove(); modalVideo = null; modalImg.hidden = false; }
+        }
         modal.addEventListener('click', closeModal);
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
         Array.prototype.forEach.call(document.querySelectorAll('.article-body figure img'), function (img) {
@@ -372,6 +376,19 @@ In txtsetup.oem:  PCI\VEN_1002&amp;DEV_4391&amp;CC_0106
                 modalImg.src = img.currentSrc || img.src;
                 modalImg.alt = img.alt;
                 modal.classList.add('open');
+            });
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('.article-body figure > video'), function (video) {
+            video.addEventListener('click', function () {
+                closeModal();
+                modalVideo = video.cloneNode(true);
+                modalVideo.id = 'img-modal-video';
+                modalVideo.muted = true;
+                modalVideo.currentTime = video.currentTime;
+                modalImg.hidden = true;
+                modalImg.parentNode.appendChild(modalVideo);
+                modal.classList.add('open');
+                modalVideo.play().catch(function () {});
             });
         });
     </script>

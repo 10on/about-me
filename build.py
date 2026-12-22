@@ -186,7 +186,11 @@ def article_template(lang):
 
         var modal = document.getElementById('img-modal');
         var modalImg = document.getElementById('img-modal-img');
-        function closeModal() { modal.classList.remove('open'); }
+        var modalVideo = null;
+        function closeModal() {
+            modal.classList.remove('open');
+            if (modalVideo) { modalVideo.remove(); modalVideo = null; modalImg.hidden = false; }
+        }
         modal.addEventListener('click', closeModal);
         document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
         Array.prototype.forEach.call(document.querySelectorAll('.article-body figure img'), function (img) {
@@ -194,6 +198,19 @@ def article_template(lang):
                 modalImg.src = img.currentSrc || img.src;
                 modalImg.alt = img.alt;
                 modal.classList.add('open');
+            });
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('.article-body figure > video'), function (video) {
+            video.addEventListener('click', function () {
+                closeModal();
+                modalVideo = video.cloneNode(true);
+                modalVideo.id = 'img-modal-video';
+                modalVideo.muted = true;
+                modalVideo.currentTime = video.currentTime;
+                modalImg.hidden = true;
+                modalImg.parentNode.appendChild(modalVideo);
+                modal.classList.add('open');
+                modalVideo.play().catch(function () {});
             });
         });
     </script>
