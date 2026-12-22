@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" role="img" font-family="'Space Mono','SF Mono',Consolas,Menlo,monospace" font-size="18" fill="#1A1C20">
+<title>Пример раскроя листа 4 мм</title>
+<rect width="640" height="430" rx="12" fill="#E6CDA3"/>
+<rect x="20.0" y="20.0" width="600.0" height="300.0" fill="#A98F66" stroke="#4A3D2E" stroke-width="1" rx="0.0"/>
+<rect x="20.0" y="20.0" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="87.2" y="47.2" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="20.0" y="65.1" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="87.2" y="92.3" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="20.0" y="110.2" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="87.2" y="137.4" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="20.0" y="155.4" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="87.2" y="182.6" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="20.0" y="200.5" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="87.2" y="227.7" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="20.0" y="245.6" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="87.2" y="272.8" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="155.1" y="20.0" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="222.3" y="47.2" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="155.1" y="65.1" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="222.3" y="92.3" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="155.1" y="110.2" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="222.3" y="137.4" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="155.1" y="155.4" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="222.3" y="182.6" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="155.1" y="200.5" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="222.3" y="227.7" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="155.1" y="245.6" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="222.3" y="272.8" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="290.2" y="20.0" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="357.4" y="47.2" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="290.2" y="65.1" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="357.4" y="92.3" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="290.2" y="110.2" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="357.4" y="137.4" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="290.2" y="155.4" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="357.4" y="182.6" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="290.2" y="200.5" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="357.4" y="227.7" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="290.2" y="245.6" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="357.4" y="272.8" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="425.4" y="20.0" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="492.6" y="47.2" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="425.4" y="65.1" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="492.6" y="92.3" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="425.4" y="110.2" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="492.6" y="137.4" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="425.4" y="155.4" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="492.6" y="182.6" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="425.4" y="200.5" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="492.6" y="227.7" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="425.4" y="245.6" width="134.4" height="44.4" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<text x="492.6" y="272.8" text-anchor="middle" font-size="15">560 × 185</text>
+<rect x="560.5" y="20.0" width="44.4" height="72.0" fill="#EE7440" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<rect x="560.5" y="92.7" width="44.4" height="72.0" fill="#EE7440" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<rect x="560.5" y="165.4" width="44.4" height="72.0" fill="#EE7440" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<rect x="560.5" y="238.2" width="44.4" height="72.0" fill="#EE7440" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<rect x="20.0" y="290.7" width="136.8" height="14.4" fill="#C9CDD4" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<rect x="157.5" y="290.7" width="136.8" height="14.4" fill="#C9CDD4" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<rect x="295.0" y="290.7" width="136.8" height="14.4" fill="#C9CDD4" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<rect x="432.6" y="290.7" width="74.4" height="14.4" fill="#C9CDD4" stroke="#4A3D2E" stroke-width="0.8" rx="0.0"/>
+<rect x="20.0" y="338.0" width="18.0" height="18.0" fill="#F7EAD0" stroke="#4A3D2E" stroke-width="1" rx="0.0"/>
+<text x="48.0" y="353.0" text-anchor="start" font-size="18">боковые 560 × 185 — 24</text>
+<rect x="20.0" y="366.0" width="18.0" height="18.0" fill="#EE7440" stroke="#4A3D2E" stroke-width="1" rx="0.0"/>
+<text x="48.0" y="381.0" text-anchor="start" font-size="18">торцы 300 × 185 — 4</text>
+<rect x="20.0" y="394.0" width="18.0" height="18.0" fill="#C9CDD4" stroke="#4A3D2E" stroke-width="1" rx="0.0"/>
+<text x="48.0" y="409.0" text-anchor="start" font-size="18">полосы шириной 60 мм — 4</text>
+<text x="620.0" y="353.0" text-anchor="end" font-size="18">2500 × 1250</text>
+</svg>

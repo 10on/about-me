@@ -703,7 +703,9 @@ main {
     cursor: zoom-out;
 }
 
-#img-modal-img {
+#img-modal-img,
+#img-modal-video {
+    height: auto;
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
@@ -1258,6 +1260,36 @@ main {
     margin: 0 auto;
     border: 1px solid var(--border);
     cursor: zoom-in;
+}
+
+.article-body .figure-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin: 1.8rem 0;
+}
+
+.article-body .figure-pair figure {
+    margin: 0;
+}
+
+.article-body .figure-pair img,
+.article-body .figure-pair video {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 640 / 340;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    cursor: zoom-in;
+}
+
+@media (max-width: 600px) {
+    .article-body .figure-pair {
+        grid-template-columns: 1fr;
+    }
 }
 
 .article-body figcaption {
