@@ -1,5 +1,14 @@
 [
   {
+    "id": "platy-lutom",
+    "date": "29.12.2026",
+    "tags": [
+      "diy",
+      "electronics"
+    ],
+    "text": "While digging through my archives, I also found some examples of circuit boards I made with the toner transfer method.<br><br>The other day a colleague and I were standing in the kitchen, and he reminded me that people once used to make circuit boards with a clothes iron. I remembered it and thought: you can probably still make them now. The only thing I'm missing at home is a laser printer. It's on <a href=\"wishlist.html\">my wishlist</a>, by the way.<br><br>Though instead of toner transfer, I'm planning to use photoresist after all.<br><br><img alt=\"Circuit boards made with the toner transfer method\" src=\"../img/notes/lut-boards.webp\" width=\"1600\" height=\"1543\" loading=\"lazy\" />"
+  },
+  {
     "id": "korpusa-do-3d-pechati",
     "date": "29.12.2026",
     "tags": [
