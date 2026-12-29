@@ -1,6 +1,5 @@
 ---
-date: 29.12.2026
-time: 12:00
+date: 30.12.2026
 tags: diy, electronics
 ---
 While digging through my archives, I also found some examples of circuit boards I made with the toner transfer method.
