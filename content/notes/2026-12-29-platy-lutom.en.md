@@ -9,4 +9,4 @@ The other day a colleague and I were standing in the kitchen, and he reminded me
 
 Though instead of toner transfer, I'm planning to use photoresist after all.
 
-![Circuit boards made with the toner transfer method](img/notes/lut-boards-merged.webp)
+![Circuit boards made with the toner transfer method](img/notes/lut-boards-merged-2.webp)
